@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-screen text-slate-100 antialiased;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(148, 163, 184, 0.14), transparent 24%),
+    radial-gradient(circle at 80% 22%, rgba(249, 115, 22, 0.08), transparent 20%),
+    linear-gradient(180deg, #0a0a0f 0%, #0f1118 45%, #090b11 100%);
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+.panel {
+  @apply rounded-3xl border border-white/10 bg-white/[0.04] backdrop-blur;
+}
+
+.input {
+  @apply w-full rounded-2xl border border-white/10 bg-slate-900/80 px-4 py-3 text-sm text-white outline-none transition focus:border-brand-500;
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-2xl bg-gradient-to-r from-orange-500 to-orange-400 px-5 py-3 text-sm font-semibold text-white transition hover:from-orange-400 hover:to-orange-300;
+}
+
+.button-secondary {
+  @apply inline-flex items-center justify-center rounded-2xl border border-white/10 bg-white/[0.04] px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/[0.08];
+}
